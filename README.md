@@ -53,6 +53,10 @@ Car Brochure Archive is built around a real-world niche: classic vehicle sales b
 - SEO-minded document titles and metadata for home, make, model, listing, settings, and support pages.
 - Responsive layouts tuned for desktop, tablet, and mobile.
 
+![Chevrolet make page with featured brochure and model cards](docs/screenshots/make-page-chevrolet.png)
+
+![Chevrolet archive browse results with filters and listing cards](docs/screenshots/browse-chevrolet-results.png)
+
 ### Admin And Catalog Management
 
 - Admin dashboard and system settings areas.
@@ -60,6 +64,10 @@ Car Brochure Archive is built around a real-world niche: classic vehicle sales b
 - User management and seller management workflows.
 - Reusable global UI components such as data grids, dropdown lists, tooltips, message bars, and icon buttons.
 - Documentation and mapping screens for operational maintenance.
+
+![Admin data manager with eBay maintenance jobs](docs/screenshots/admin-data-manager.png)
+
+![Admin system settings screen](docs/screenshots/admin-system-settings.png)
 
 ### Listing Tool
 
